@@ -1808,3 +1808,36 @@ li { margin-bottom: .35em; }
   .hero { background: #fff; color: var(--ink); }
   .hero h1 { color: var(--ink); }
 }
+
+/* ============================================================
+   Фикс горизонтального переполнения (планшет и мобильные)
+   Десктоп (≥1081px) не затрагивается: правила действуют
+   только внутри медиа-запросов ниже.
+   ============================================================ */
+@media (max-width: 1080px) {
+  /* Колонки сеток могут сжиматься ниже ширины содержимого —
+     иначе таблицы (min-width) и длинные селекты распирают страницу */
+  .grid-2 > *, .grid-3 > *, .grid-4 > *,
+  .dir-grid > *, .principles > *,
+  .filters > *, .filter-row, .filters__footer,
+  .svedeniya-layout > *, .program-hero__grid > * { min-width: 0; }
+
+  /* Селект не шире родителя: длинная опция обрезается,
+     а не растягивает форму и карточку */
+  .select, .sort-select { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
+
+  /* Поля и инпуты сжимаются вместе с карточкой */
+  .form, .field, .input-with-btn, .input-with-btn .input,
+  .input, .textarea { min-width: 0; }
+
+  /* Длинные подписи кнопок переносятся на вторую строку,
+     а не вылезают за границы карточки */
+  .btn, .file-link { white-space: normal; text-align: center; }
+}
+
+@media (max-width: 480px) {
+  /* На узких экранах кнопки внутри карточек и фильтров — во всю ширину */
+  .card .btn, .filters .btn { width: 100%; }
+  /* Кроме кнопок в составной строке «инпут + кнопка» (ИНН и т.п.) */
+  .input-with-btn .btn { width: auto; flex-shrink: 0; }
+}
