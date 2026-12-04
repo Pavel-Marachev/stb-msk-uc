@@ -433,6 +433,32 @@
     $$("[data-reveal]").forEach(function (el) { el.classList.add("is-revealed"); });
   }
 
+  /* ---------- Кнопка «Наверх» ---------- */
+  var toTop = document.createElement("button");
+  toTop.type = "button";
+  toTop.className = "to-top";
+  toTop.setAttribute("aria-label", "Наверх");
+  toTop.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>';
+  document.body.appendChild(toTop);
+
+  var toTopTicking = false;
+  function toggleToTop() {
+    toTop.classList.toggle("is-visible", window.scrollY > 600);
+    toTopTicking = false;
+  }
+  window.addEventListener("scroll", function () {
+    if (!toTopTicking) {
+      toTopTicking = true;
+      requestAnimationFrame(toggleToTop);
+    }
+  }, { passive: true });
+  toggleToTop();
+
+  toTop.addEventListener("click", function () {
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" });
+  });
+
   /* ---------- Год в подвале ---------- */
   $$("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
