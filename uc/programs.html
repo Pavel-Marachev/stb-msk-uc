@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Программы обучения по защите государственной тайны — Учебный центр СТБ</title>
+  <meta name="description" content="Каталог программ ДПО учебного центра СТБ: для руководителей, специалистов РСП и сотрудников с допуском. 24–201 час, очно, документы установленного образца с внесением в ФИС ФРДО.">
+  <link rel="icon" type="image/png" href="../assets/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__back" href="../index.html" title="На главную stb-msk.ru">← stb-msk.ru</a>
+      <a class="logo" href="index.html" aria-label="Учебный центр СТБ — на главную раздела">
+        <img src="../assets/img/logo.png" alt="Логотип ООО «СТБ»" width="40" height="39">
+        <span class="logo__text">
+          <span class="logo__name">СТБ</span>
+          <span class="logo__sub">Учебный центр</span>
+        </span>
+      </a>
+      <nav class="nav" id="main-nav" aria-label="Навигация учебного центра">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="programs.html" aria-current="page">Программы</a></li>
+          <li><a class="nav__link" href="raspisanie.html">Расписание</a></li>
+          <li><a class="nav__link is-disabled" href="#" data-section="Индивидуальный учебный план">Индивидуальный план</a></li>
+          <li><a class="nav__link" href="vyezdnoe.html">Выездное обучение</a></li>
+          <li class="nav__item">
+            <a class="nav__link" href="svedeniya.html" aria-haspopup="true">Сведения об организации ▾</a>
+            <ul class="dropdown" aria-label="Подразделы сведений об организации">
+              <li class="dropdown__note" aria-hidden="true">Обязательный раздел</li>
+              <li><a href="svedeniya.html#sec-1">Основные сведения</a></li>
+              <li><a href="svedeniya.html#sec-2">Структура и органы управления</a></li>
+              <li><a href="svedeniya.html#sec-3">Документы</a></li>
+              <li><a href="svedeniya.html#sec-4">Образование</a></li>
+              <li><a href="svedeniya.html#sec-5">Руководство и педагогический состав</a></li>
+              <li><a href="svedeniya.html#sec-6">Материально-техническое обеспечение</a></li>
+              <li><a href="svedeniya.html#sec-7">Платные образовательные услуги</a></li>
+              <li><a href="svedeniya.html#sec-8">Финансово-хозяйственная деятельность</a></li>
+              <li><a href="svedeniya.html#sec-9">Вакантные места</a></li>
+              <li><a href="svedeniya.html#sec-10">Стипендии</a></li>
+              <li><a href="svedeniya.html#sec-11">Международное сотрудничество</a></li>
+            </ul>
+          </li>
+          <li><a class="nav__link is-disabled" href="#" data-section="Контакты учебного центра">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <div class="search">
+          <button class="search__toggle" type="button" aria-expanded="false" aria-label="Поиск по сайту">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </button>
+          <form class="search__box" role="search">
+            <input class="search__input" type="search" placeholder="Поиск по сайту…" aria-label="Поиск по сайту">
+            <button class="btn btn--primary" type="submit">Найти</button>
+          </form>
+        </div>
+        <button class="btn btn--primary" type="button" data-modal-open="lead-modal" data-modal-context="Заявка из каталога программ">Оставить заявку</button>
+      </div>
+      <button class="burger" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="../index.html">Главная</a></li>
+          <li><a href="index.html">Учебный центр</a></li>
+          <li><span aria-current="page">Программы</span></li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- ЗАГОЛОВОК СТРАНИЦЫ -->
+    <section class="section--tight" style="padding-bottom: 24px;">
+      <div class="container">
+        <span class="eyebrow"><span class="dot dot--blue" aria-hidden="true"></span> Программы обучения</span>
+        <h1 style="font-size: clamp(1.8rem, 3.5vw, 2.6rem);">Подберите программу по роли, объёму и ближайшей дате начала занятий</h1>
+        <p class="lead" style="max-width: 44em;">Не нашли подходящую? Соберём индивидуальный учебный план под задачи вашей организации.
+          <button class="link-arrow" type="button" data-modal-open="lead-modal" data-modal-context="Запрос индивидуального учебного плана (каталог)" style="background:none;border:0;cursor:pointer;font:inherit;color:var(--accent);">Запросить ИУП <span class="arrow" aria-hidden="true">→</span></button>
+        </p>
+      </div>
+    </section>
+
+    <!-- ФИЛЬТРЫ + РЕЗУЛЬТАТЫ -->
+    <section class="section--tight section--alt" style="padding-top: 32px;" data-catalog aria-label="Каталог программ">
+      <div class="container">
+
+        <div class="filters" data-reveal>
+          <div class="filter-row">
+            <span class="filter-row__label" id="fl-role">Кому</span>
+            <div class="chips" role="group" aria-labelledby="fl-role">
+              <button class="chip" type="button" data-filter-group="role" data-filter-value="all" aria-pressed="true">Все</button>
+              <button class="chip" type="button" data-filter-group="role" data-filter-value="rukovoditel" aria-pressed="false">Руководителю</button>
+              <button class="chip" type="button" data-filter-group="role" data-filter-value="specialist" aria-pressed="false">Специалисту по ЗГТ</button>
+              <button class="chip" type="button" data-filter-group="role" data-filter-value="sotrudnik" aria-pressed="false">Сотруднику с допуском</button>
+            </div>
+          </div>
+          <div class="filter-row">
+            <span class="filter-row__label" id="fl-type">Тип</span>
+            <div class="chips" role="group" aria-labelledby="fl-type">
+              <button class="chip" type="button" data-filter-group="type" data-filter-value="all" aria-pressed="true">Все</button>
+              <button class="chip" type="button" data-filter-group="type" data-filter-value="base" aria-pressed="false">Базовая подготовка</button>
+              <button class="chip" type="button" data-filter-group="type" data-filter-value="pk" aria-pressed="false">Повышение квалификации</button>
+              <button class="chip" type="button" data-filter-group="type" data-filter-value="module" aria-pressed="false">Модуль</button>
+            </div>
+          </div>
+          <div class="filter-row">
+            <span class="filter-row__label" id="fl-hours">Объём</span>
+            <div class="chips" role="group" aria-labelledby="fl-hours">
+              <button class="chip" type="button" data-filter-group="hours" data-filter-value="all" aria-pressed="true">Все</button>
+              <button class="chip" type="button" data-filter-group="hours" data-filter-value="h24" aria-pressed="false">до 24 ч</button>
+              <button class="chip" type="button" data-filter-group="hours" data-filter-value="h72" aria-pressed="false">25–72 ч</button>
+              <button class="chip" type="button" data-filter-group="hours" data-filter-value="h201" aria-pressed="false">свыше 72 ч</button>
+            </div>
+          </div>
+          <div class="filter-row">
+            <span class="filter-row__label" id="fl-format">Формат</span>
+            <div class="chips" role="group" aria-labelledby="fl-format">
+              <button class="chip" type="button" data-filter-group="format" data-filter-value="all" aria-pressed="true">Все</button>
+              <button class="chip" type="button" data-filter-group="format" data-filter-value="class" aria-pressed="false">В нашем классе</button>
+              <button class="chip" type="button" data-filter-group="format" data-filter-value="onsite" aria-pressed="false">На территории заказчика</button>
+            </div>
+          </div>
+          <div class="filter-row">
+            <label class="filter-row__label" for="filter-month">Дата начала</label>
+            <select class="select" id="filter-month" data-filter-select="month">
+              <option value="all">Ближайший месяц</option>
+              <option value="dec">Декабрь 2026</option>
+              <option value="jan">Январь 2027</option>
+            </select>
+          </div>
+          <div class="filters__footer">
+            <label class="checkbox">
+              <input type="checkbox" id="filter-open">
+              <span>Показывать только программы с открытым набором</span>
+            </label>
+            <button class="btn btn--ghost" type="button" data-filters-reset>Сбросить фильтры</button>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <span class="count" data-results-count aria-live="polite">Найдено: 4 программы</span>
+          <label> Сортировка:
+            <select class="sort-select" id="sort-select">
+              <option value="date">по дате набора</option>
+              <option value="price-asc">сначала дешевле</option>
+              <option value="price-desc">сначала дороже</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="program-list">
+
+          <!-- КАРТОЧКА ПРОГРАММЫ №1 -->
+          <article class="program-card" data-role="rukovoditel" data-type="pk" data-hours="h72" data-format="class onsite" data-month="dec" data-open="yes" data-price="60000" data-date="20261215">
+            <div class="program-card__badges">
+              <span class="badge"><span class="dot dot--blue" aria-hidden="true"></span> Для руководителей</span>
+              <span class="badge badge--gold">⭐ Освобождает от гос. аттестации</span>
+            </div>
+            <div>
+              <h3><a href="program-72h.html">Организация проведения работ по защите государственной тайны в организации</a></h3>
+              <div class="program-card__meta">
+                <span>72 ч · 9 дней · очно</span>
+              </div>
+              <p class="program-card__result">Итог: свидетельство · внесение в ФИС ФРДО · срок действия 5 лет</p>
+              <div class="program-card__dates">
+                <span>📅 Ближайший поток: <strong>15 декабря 2026 г.</strong> · <span class="seats-few">осталось 4 места из 12</span></span>
+                <span class="muted">Другие даты: 12 янв, 26 янв</span>
+              </div>
+            </div>
+            <div class="program-card__side">
+              <div class="price">60 000 ₽<small>за слушателя</small></div>
+              <div class="program-card__actions">
+                <a class="btn btn--outline" href="program-72h.html">О программе</a>
+                <button class="btn btn--primary" type="button" data-modal-open="lead-modal" data-modal-context="Запись: «Организация проведения работ по ЗГТ», поток 15 декабря 2026">Записаться на 15 декабря</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- КАРТОЧКА ПРОГРАММЫ №2 -->
+          <article class="program-card" data-role="specialist" data-type="base" data-hours="h201" data-format="class onsite" data-month="jan" data-open="yes" data-price="110000" data-date="20270112">
+            <div class="program-card__badges">
+              <span class="badge"><span class="dot dot--blue" aria-hidden="true"></span> Специалисту по ЗГТ</span>
+              <span class="badge badge--outline">📦 Базовая подготовка</span>
+            </div>
+            <div>
+              <h3>Обеспечение защиты государственной тайны в организации (базовый курс)</h3>
+              <div class="program-card__meta">
+                <span>201 ч · 25 дней · очно</span>
+              </div>
+              <p class="program-card__result">Итог: удостоверение · внесение в ФИС ФРДО · срок действия 5 лет</p>
+              <p class="program-card__result"><span class="badge badge--green">Доступен по модулям — можно пройти частями</span></p>
+              <div class="program-card__dates">
+                <span>📅 Ближайший поток: <strong>12 января 2027 г.</strong> · <span class="seats-ok">осталось 9 мест из 12</span></span>
+              </div>
+            </div>
+            <div class="program-card__side">
+              <div class="price">110 000 ₽<small>за слушателя</small></div>
+              <div class="program-card__actions">
+                <a class="btn btn--outline is-disabled" href="#" data-section="Страница программы «Базовый курс»">О программе</a>
+                <a class="btn btn--outline is-disabled" href="#" data-section="Модули базового курса">Смотреть модули</a>
+                <button class="btn btn--primary" type="button" data-modal-open="lead-modal" data-modal-context="Запись: «Обеспечение ЗГТ (базовый курс)», поток 12 января 2027">Записаться</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- КАРТОЧКА ПРОГРАММЫ №3 -->
+          <article class="program-card" data-role="sotrudnik" data-type="base" data-hours="h24" data-format="class onsite" data-month="jan" data-open="yes" data-price="40000" data-date="20270119">
+            <div class="program-card__badges">
+              <span class="badge"><span class="dot dot--blue" aria-hidden="true"></span> Сотруднику с допуском</span>
+              <span class="badge badge--outline">⚡ Краткий формат</span>
+            </div>
+            <div>
+              <h3>Защита государственной тайны</h3>
+              <div class="program-card__meta">
+                <span>24 ч · 3 дня · очно</span>
+              </div>
+              <p class="program-card__result">Итог: удостоверение · внесение в ФИС ФРДО · срок действия 5 лет</p>
+              <div class="program-card__dates">
+                <span>📅 Ближайший поток: <strong>19 января 2027 г.</strong> · <span class="seats-few">осталось 2 места из 12</span></span>
+              </div>
+            </div>
+            <div class="program-card__side">
+              <div class="price">40 000 ₽<small>за слушателя</small></div>
+              <div class="program-card__actions">
+                <a class="btn btn--outline is-disabled" href="#" data-section="Страница программы «Защита государственной тайны»">О программе</a>
+                <button class="btn btn--primary" type="button" data-modal-open="lead-modal" data-modal-context="Запись: «Защита государственной тайны», поток 19 января 2027">Записаться на 19 января</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- КАРТОЧКА ПРОГРАММЫ №4 -->
+          <article class="program-card" data-role="specialist" data-type="pk" data-hours="h72" data-format="class onsite" data-month="jan" data-open="yes" data-price="60000" data-date="20270126">
+            <div class="program-card__badges">
+              <span class="badge"><span class="dot dot--blue" aria-hidden="true"></span> Специалисту по ЗГТ</span>
+              <span class="badge badge--outline">🔄 Повышение квалификации</span>
+            </div>
+            <div>
+              <h3>Обеспечение защиты государственной тайны в организации (повышение квалификации)</h3>
+              <div class="program-card__meta">
+                <span>56 ч · 7 дней · очно</span>
+              </div>
+              <p class="program-card__result">Итог: удостоверение · внесение в ФИС ФРДО · срок действия 5 лет</p>
+              <div class="program-card__dates">
+                <span>📅 Ближайший поток: <strong>26 января 2027 г.</strong> · <span class="seats-ok">осталось 8 мест из 12</span></span>
+              </div>
+            </div>
+            <div class="program-card__side">
+              <div class="price">60 000 ₽<small>за слушателя</small></div>
+              <div class="program-card__actions">
+                <a class="btn btn--outline is-disabled" href="#" data-section="Страница программы «Повышение квалификации»">О программе</a>
+                <button class="btn btn--primary" type="button" data-modal-open="lead-modal" data-modal-context="Запись: «Обеспечение ЗГТ (повышение квалификации)», поток 26 января 2027">Записаться</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="empty-state" role="status">
+          <h3>По выбранным фильтрам ничего не найдено</h3>
+          <p>Попробуйте изменить условия или <button class="link-arrow" type="button" data-modal-open="lead-modal" data-modal-context="Подбор программы (пустая выдача фильтров)" style="background:none;border:0;cursor:pointer;font:inherit;color:var(--accent);">оставьте заявку на подбор <span class="arrow" aria-hidden="true">→</span></button></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- НЕ НАШЛИ ПОДХОДЯЩУЮ ПРОГРАММУ -->
+    <section class="section--tight" aria-labelledby="no-program-title">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2 id="no-program-title">Не нашли подходящую программу?</h2>
+            <p>Типовой курс шире, чем требуется вашим сотрудникам? Нужно обучить группу без ожидания общего набора? Хотите комбинацию отдельных модулей? Соберём программу под задачи вашей организации: нужный объём, состав тем, сроки и график занятий.</p>
+          </div>
+          <button class="btn btn--white btn--lg" type="button" data-modal-open="lead-modal" data-modal-context="Запрос индивидуального учебного плана">Запросить индивидуальный учебный план <span class="arrow" aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ -->
+    <section class="section" aria-labelledby="kp-title">
+      <div class="container">
+        <div class="grid-2" style="align-items: start;">
+          <div>
+            <span class="eyebrow">Для групп сотрудников</span>
+            <h2 id="kp-title">Нужен расчёт для группы сотрудников?</h2>
+            <p class="lead">Подготовим коммерческое предложение с учётом количества слушателей, формата обучения и индивидуальных условий.</p>
+            <ul class="check-list" style="margin-top: 20px;">
+              <li><span class="tick" aria-hidden="true">✓</span>Расчёт в течение одного рабочего дня</li>
+              <li><span class="tick" aria-hidden="true">✓</span>Специальные условия при группе от 3 слушателей</li>
+              <li><span class="tick" aria-hidden="true">✓</span>Любой формат: наш класс, выездное обучение, индивидуальный план</li>
+            </ul>
+          </div>
+          <div class="card" data-reveal>
+            <h3 style="margin-bottom: 18px;">Запросить коммерческое предложение</h3>
+            <form class="form" novalidate>
+              <div class="field">
+                <label for="kp-inn">ИНН организации <span class="req" aria-hidden="true">*</span></label>
+                <div class="input-with-btn">
+                  <input class="input" id="kp-inn" name="inn" type="text" inputmode="numeric" data-validate="inn" placeholder="10 или 12 цифр" required>
+                  <button class="btn btn--outline" type="button" data-inn-lookup>Найти</button>
+                </div>
+                <span class="error">ИНН состоит из 10 или 12 цифр</span>
+              </div>
+              <div class="field">
+                <label for="kp-count">Количество слушателей <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="kp-count" name="count" type="number" min="1" max="100" required>
+                <span class="error">Укажите количество слушателей</span>
+              </div>
+              <div class="field">
+                <label for="kp-program">Интересующая программа</label>
+                <select class="select" id="kp-program" name="program">
+                  <option value="">Выбрать из списка</option>
+                  <option>Организация проведения работ по ЗГТ (72 ч)</option>
+                  <option>Обеспечение ЗГТ — базовый курс (201 ч)</option>
+                  <option>Защита государственной тайны (24 ч)</option>
+                  <option>Обеспечение ЗГТ — повышение квалификации (56 ч)</option>
+                  <option>Несколько программ / нужен подбор</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="kp-terms">Желаемые сроки</label>
+                <input class="input" id="kp-terms" name="terms" type="text" placeholder="Например: февраль 2027">
+              </div>
+              <div class="field">
+                <span style="font-size:.85rem;font-weight:600;">Формат обучения</span>
+                <div class="radio-group">
+                  <label class="radio"><input type="radio" name="format" value="class" checked> В нашем учебном классе</label>
+                  <label class="radio"><input type="radio" name="format" value="onsite"> На территории заказчика</label>
+                  <label class="radio"><input type="radio" name="format" value="discuss"> Нужно обсудить</label>
+                </div>
+              </div>
+              <div class="field">
+                <label for="kp-email">Электронная почта для КП <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="kp-email" name="email" type="email" autocomplete="email" required>
+                <span class="error">Укажите корректный e-mail</span>
+              </div>
+              <div class="field">
+                <label class="checkbox">
+                  <input type="checkbox" name="pdn" required>
+                  <span>Согласен на обработку персональных данных <span class="req" aria-hidden="true">*</span></span>
+                </label>
+                <span class="error">Необходимо согласие на обработку персональных данных</span>
+              </div>
+              <button class="btn btn--primary btn--lg btn--block" type="submit">Запросить коммерческое предложение <span class="arrow" aria-hidden="true">→</span></button>
+            </form>
+            <div class="form__success" role="status">
+              <div class="ok-icon" aria-hidden="true">✓</div>
+              <h3>Запрос отправлен</h3>
+              <p class="muted">Подготовим коммерческое предложение и вышлем на указанную почту в течение рабочего дня.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="../assets/img/logo.png" alt="Логотип ООО «СТБ»" width="44" height="43">
+          <p>Учебный центр ООО «Современные технологии безопасности» — дополнительное профессиональное образование в области защиты государственной тайны</p>
+        </div>
+        <nav aria-label="Программы в подвале">
+          <h4>Программы</h4>
+          <ul>
+            <li><a href="programs.html">Все программы</a></li>
+            <li><a href="raspisanie.html">Расписание</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Услуги в подвале">
+          <h4>Услуги</h4>
+          <ul>
+            <li><a class="is-disabled" href="#" data-section="Индивидуальный учебный план">Индивидуальный план</a></li>
+            <li><a href="vyezdnoe.html">Выездное обучение</a></li>
+            <li><a class="is-disabled" href="#" data-section="Корпоративное обучение">Корпоративное</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h4>Контакты</h4>
+          <ul class="footer__contacts">
+            <li><span class="ico" aria-hidden="true">✆</span><a href="tel:88002225472">8 800 222-54-72</a></li>
+            <li><span class="ico" aria-hidden="true">✉</span><a href="mailto:uc@stb-msk.ru">uc@stb-msk.ru</a></li>
+            <li><span class="ico" aria-hidden="true">⚲</span><span>127434, Москва, ул. Прянишникова, д. 19, стр. 1</span></li>
+            <li><span class="ico" aria-hidden="true">◷</span><span>Пн–Пт, 10:00–18:00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__mandatory">
+        <span>Обязательная информация:</span>
+        <a href="svedeniya.html">Сведения об образовательной организации</a> ·
+        <a href="../licenses.html">Лицензии</a> ·
+        <a href="svedeniya.html#sec-3">Документы</a>
+      </div>
+      <div class="footer__legal">
+        <span>© <span data-year>2026</span> ООО «Современные технологии безопасности»</span>
+        <a class="is-disabled" href="#" data-section="Пользовательское соглашение">Пользовательское соглашение</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО: ОСТАВИТЬ ЗАЯВКУ -->
+  <div class="modal" id="lead-modal" role="dialog" aria-modal="true" aria-labelledby="lead-modal-title" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">✕</button>
+      <h2 id="lead-modal-title" style="font-size: 1.4rem;">Оставить заявку</h2>
+      <p class="muted small">Специалист свяжется с вами в течение часа в рабочее время (Пн–Пт, 10:00–18:00).</p>
+      <div class="modal__context" aria-live="polite"></div>
+      <form class="form" novalidate>
+        <input type="hidden" name="topic" value="">
+        <div class="field">
+          <label for="lead-name">Ваше имя <span class="req" aria-hidden="true">*</span></label>
+          <input class="input" id="lead-name" name="name" type="text" autocomplete="name" required>
+          <span class="error">Укажите имя</span>
+        </div>
+        <div class="field">
+          <label for="lead-phone">Телефон <span class="req" aria-hidden="true">*</span></label>
+          <input class="input" id="lead-phone" name="phone" type="tel" autocomplete="tel" data-validate="phone" placeholder="+7 (___) ___-__-__" required>
+          <span class="error">Укажите корректный телефон</span>
+        </div>
+        <div class="field">
+          <label for="lead-email">Электронная почта <span class="req" aria-hidden="true">*</span></label>
+          <input class="input" id="lead-email" name="email" type="email" autocomplete="email" required>
+          <span class="error">Укажите корректный e-mail</span>
+        </div>
+        <div class="field">
+          <label for="lead-org">Организация</label>
+          <input class="input" id="lead-org" name="org" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="lead-comment">Комментарий</label>
+          <textarea class="textarea" id="lead-comment" name="comment" placeholder="Опишите задачу: программа, количество слушателей, сроки"></textarea>
+        </div>
+        <div class="field">
+          <label class="checkbox">
+            <input type="checkbox" name="pdn" required>
+            <span>Согласен на обработку персональных данных <span class="req" aria-hidden="true">*</span></span>
+          </label>
+          <span class="error">Необходимо согласие на обработку персональных данных</span>
+        </div>
+        <button class="btn btn--primary btn--lg btn--block" type="submit">Отправить заявку</button>
+        <p class="form__note">Нажимая кнопку, вы отправляете заявку в ООО «СТБ». Это прототип: данные никуда не передаются.</p>
+      </form>
+      <div class="form__success" role="status">
+        <div class="ok-icon" aria-hidden="true">✓</div>
+        <h3>Заявка отправлена</h3>
+        <p class="muted">Специалист учебного центра свяжется с вами в течение часа в рабочее время.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script>
+    // Кнопка «Найти» по ИНН — прототипная заглушка автозаполнения
+    document.querySelectorAll("[data-inn-lookup]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        window.stbToast("Автозаполнение по ИНН появится в финальной версии (интеграция с реестром ФНС)");
+      });
+    });
+  </script>
+</body>
+</html>

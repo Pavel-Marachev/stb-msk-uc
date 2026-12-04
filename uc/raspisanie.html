@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Расписание наборов групп — Учебный центр СТБ</title>
+  <meta name="description" content="Актуальное расписание наборов учебного центра СТБ: даты потоков по программам защиты государственной тайны, свободные места, бронирование. Декабрь 2026 — январь 2027.">
+  <link rel="icon" type="image/png" href="../assets/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__back" href="../index.html" title="На главную stb-msk.ru">← stb-msk.ru</a>
+      <a class="logo" href="index.html" aria-label="Учебный центр СТБ — на главную раздела">
+        <img src="../assets/img/logo.png" alt="Логотип ООО «СТБ»" width="40" height="39">
+        <span class="logo__text">
+          <span class="logo__name">СТБ</span>
+          <span class="logo__sub">Учебный центр</span>
+        </span>
+      </a>
+      <nav class="nav" id="main-nav" aria-label="Навигация учебного центра">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="programs.html">Программы</a></li>
+          <li><a class="nav__link" href="raspisanie.html" aria-current="page">Расписание</a></li>
+          <li><a class="nav__link is-disabled" href="#" data-section="Индивидуальный учебный план">Индивидуальный план</a></li>
+          <li><a class="nav__link" href="vyezdnoe.html">Выездное обучение</a></li>
+          <li class="nav__item">
+            <a class="nav__link" href="svedeniya.html" aria-haspopup="true">Сведения об организации ▾</a>
+            <ul class="dropdown" aria-label="Подразделы сведений об организации">
+              <li class="dropdown__note" aria-hidden="true">Обязательный раздел</li>
+              <li><a href="svedeniya.html#sec-1">Основные сведения</a></li>
+              <li><a href="svedeniya.html#sec-2">Структура и органы управления</a></li>
+              <li><a href="svedeniya.html#sec-3">Документы</a></li>
+              <li><a href="svedeniya.html#sec-4">Образование</a></li>
+              <li><a href="svedeniya.html#sec-5">Руководство и педагогический состав</a></li>
+              <li><a href="svedeniya.html#sec-6">Материально-техническое обеспечение</a></li>
+              <li><a href="svedeniya.html#sec-7">Платные образовательные услуги</a></li>
+              <li><a href="svedeniya.html#sec-8">Финансово-хозяйственная деятельность</a></li>
+              <li><a href="svedeniya.html#sec-9">Вакантные места</a></li>
+              <li><a href="svedeniya.html#sec-10">Стипендии</a></li>
+              <li><a href="svedeniya.html#sec-11">Международное сотрудничество</a></li>
+            </ul>
+          </li>
+          <li><a class="nav__link is-disabled" href="#" data-section="Контакты учебного центра">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <div class="search">
+          <button class="search__toggle" type="button" aria-expanded="false" aria-label="Поиск по сайту">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </button>
+          <form class="search__box" role="search">
+            <input class="search__input" type="search" placeholder="Поиск по сайту…" aria-label="Поиск по сайту">
+            <button class="btn btn--primary" type="submit">Найти</button>
+          </form>
+        </div>
+        <button class="btn btn--primary" type="button" data-modal-open="lead-modal" data-modal-context="Заявка со страницы расписания">Оставить заявку</button>
+      </div>
+      <button class="burger" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="../index.html">Главная</a></li>
+          <li><a href="index.html">Учебный центр</a></li>
+          <li><span aria-current="page">Расписание</span></li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- ЗАГОЛОВОК И ФИЛЬТРЫ -->
+    <section class="section--tight" data-schedule>
+      <div class="container">
+        <span class="eyebrow"><span class="dot dot--blue" aria-hidden="true"></span> Расписание набора групп</span>
+        <h1 style="font-size: clamp(1.8rem, 3.5vw, 2.6rem);">Расписание наборов групп</h1>
+        <p class="lead">Актуально на 01 декабря 2026 года, 10:00</p>
+
+        <div class="filters" style="margin-top: 24px;" data-reveal>
+          <div class="filter-row">
+            <label class="filter-row__label" for="schedule-program">Программа</label>
+            <select class="select" id="schedule-program">
+              <option value="all">Все программы</option>
+              <option value="zgt72">Организация работ по ЗГТ (72 ч)</option>
+              <option value="zgt24">Защита государственной тайны (24 ч)</option>
+              <option value="zgt201">Обеспечение ЗГТ — базовый курс (201 ч)</option>
+              <option value="zgt56">Обеспечение ЗГТ — повышение квалификации (56 ч)</option>
+              <option value="tzi">Модуль: Техническая защита информации (24 ч)</option>
+            </select>
+            <label class="filter-row__label" for="schedule-month" style="min-width: 0;">Период</label>
+            <select class="select" id="schedule-month">
+              <option value="all">Все месяцы</option>
+              <option value="dec">Декабрь 2026</option>
+              <option value="jan">Январь 2027</option>
+            </select>
+            <div class="tabs" role="tablist" aria-label="Вид расписания">
+              <button type="button" role="tab" data-view-tab="table" aria-selected="true">Таблица</button>
+              <button type="button" role="tab" data-view-tab="calendar" aria-selected="false">Календарь</button>
+            </div>
+          </div>
+          <div class="filters__footer">
+            <label class="checkbox">
+              <input type="checkbox" id="schedule-available">
+              <span>Показать только потоки со свободными местами</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- ВИД: ТАБЛИЦА -->
+        <div data-view="table">
+          <!-- ДЕКАБРЬ 2026 -->
+          <div class="schedule-month" data-month="dec">
+            <div class="month-title">
+              <h2 style="font-size: 1.4rem; margin: 0;">Декабрь 2026</h2>
+              <span>2 потока</span>
+            </div>
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th scope="col">Начало</th>
+                    <th scope="col">Окончание</th>
+                    <th scope="col">Программа</th>
+                    <th scope="col" class="col-fit">Объём</th>
+                    <th scope="col" class="col-fit">Места</th>
+                    <th scope="col" class="col-fit"><span style="position:absolute;left:-9999px;">Действие</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-program="zgt72" data-available="yes">
+                    <td class="num"><strong>15 дек</strong></td>
+                    <td class="num">25 дек</td>
+                    <td><a href="program-72h.html">Организация работ по ЗГТ</a></td>
+                    <td class="num col-fit">72 ч</td>
+                    <td class="col-fit"><span class="pill pill--few">4 из 12</span></td>
+                    <td class="col-fit"><button class="btn btn--primary btn--fixed" type="button" data-modal-open="lead-modal" data-modal-context="Бронирование: «Организация работ по ЗГТ», 15–25 декабря 2026">Забронировать</button></td>
+                  </tr>
+                  <tr data-program="zgt24" data-available="yes">
+                    <td class="num"><strong>19 дек</strong></td>
+                    <td class="num">21 дек</td>
+                    <td>Защита государственной тайны</td>
+                    <td class="num col-fit">24 ч</td>
+                    <td class="col-fit"><span class="pill pill--few">1 из 12</span></td>
+                    <td class="col-fit"><button class="btn btn--primary btn--fixed" type="button" data-modal-open="lead-modal" data-modal-context="Бронирование: «Защита государственной тайны», 19–21 декабря 2026">Забронировать</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- ЯНВАРЬ 2027 -->
+          <div class="schedule-month" data-month="jan">
+            <div class="month-title">
+              <h2 style="font-size: 1.4rem; margin: 0;">Январь 2027</h2>
+              <span>3 потока</span>
+            </div>
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th scope="col">Начало</th>
+                    <th scope="col">Окончание</th>
+                    <th scope="col">Программа</th>
+                    <th scope="col" class="col-fit">Объём</th>
+                    <th scope="col" class="col-fit">Места</th>
+                    <th scope="col" class="col-fit"><span style="position:absolute;left:-9999px;">Действие</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-program="zgt201" data-available="yes">
+                    <td class="num"><strong>12 янв</strong></td>
+                    <td class="num">15 фев</td>
+                    <td>Обеспечение ЗГТ (базовый курс)</td>
+                    <td class="num col-fit">201 ч</td>
+                    <td class="col-fit"><span class="pill pill--ok">9 из 12</span></td>
+                    <td class="col-fit"><button class="btn btn--primary btn--fixed" type="button" data-modal-open="lead-modal" data-modal-context="Бронирование: «Обеспечение ЗГТ (базовый курс)», 12 января — 15 февраля 2027">Забронировать</button></td>
+                  </tr>
+                  <tr data-program="zgt56" data-available="no">
+                    <td class="num"><strong>26 янв</strong></td>
+                    <td class="num">03 фев</td>
+                    <td>Обеспечение ЗГТ (повышение квалификации)</td>
+                    <td class="num col-fit">56 ч</td>
+                    <td class="col-fit"><span class="pill pill--wait">0 из 12</span></td>
+                    <td class="col-fit"><button class="btn btn--outline btn--fixed" type="button" data-modal-open="lead-modal" data-modal-context="Лист ожидания: «Обеспечение ЗГТ (повышение квалификации)», 26 января 2027">Лист ожидания</button></td>
+                  </tr>
+                  <tr data-program="tzi" data-available="no">
+                    <td class="num"><strong>20 янв</strong></td>
+                    <td class="num">—</td>
+                    <td>Модуль: Техническая защита информации</td>
+                    <td class="num col-fit">24 ч</td>
+                    <td class="col-fit"><span class="pill pill--request">по запросу</span></td>
+                    <td class="col-fit"><button class="btn btn--outline btn--fixed" type="button" data-modal-open="lead-modal" data-modal-context="Уточнение даты: «Модуль: Техническая защита информации»">Уточнить дату</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ВИД: КАЛЕНДАРЬ -->
+        <div data-view="calendar" hidden>
+          <div class="schedule-month" data-month="dec">
+            <div class="month-title"><h2 style="font-size: 1.4rem; margin: 0;">Декабрь 2026</h2></div>
+            <div class="calendar-grid" role="grid" aria-label="Календарь декабря 2026">
+              <span class="cal-dow">Пн</span><span class="cal-dow">Вт</span><span class="cal-dow">Ср</span><span class="cal-dow">Чт</span><span class="cal-dow">Пт</span><span class="cal-dow">Сб</span><span class="cal-dow">Вс</span>
+              <span class="cal-day cal-day--empty" aria-hidden="true"></span>
+              <span class="cal-day"><span class="cal-num">1</span></span>
+              <span class="cal-day"><span class="cal-num">2</span></span>
+              <span class="cal-day"><span class="cal-num">3</span></span>
+              <span class="cal-day"><span class="cal-num">4</span></span>
+              <span class="cal-day"><span class="cal-num">5</span></span>
+              <span class="cal-day"><span class="cal-num">6</span></span>
+              <span class="cal-day"><span class="cal-num">7</span></span>
+              <span class="cal-day"><span class="cal-num">8</span></span>
+              <span class="cal-day"><span class="cal-num">9</span></span>
+              <span class="cal-day"><span class="cal-num">10</span></span>
+              <span class="cal-day"><span class="cal-num">11</span></span>
+              <span class="cal-day"><span class="cal-num">12</span></span>
+              <span class="cal-day"><span class="cal-num">13</span></span>
+              <span class="cal-day"><span class="cal-num">14</span></span>
+              <button class="cal-day cal-day--event" type="button" data-modal-open="lead-modal" data-modal-context="Бронирование: «Организация работ по ЗГТ», 15–25 декабря 2026"><span class="cal-num">15</span><span class="cal-event">Организация работ по ЗГТ · 72 ч</span></button>
+              <span class="cal-day"><span class="cal-num">16</span></span>
+              <span class="cal-day"><span class="cal-num">17</span></span>
+              <span class="cal-day"><span class="cal-num">18</span></span>
+              <button class="cal-day cal-day--event" type="button" data-modal-open="lead-modal" data-modal-context="Бронирование: «Защита государственной тайны», 19–21 декабря 2026"><span class="cal-num">19</span><span class="cal-event">Защита ГТ · 24 ч</span></button>
+              <span class="cal-day"><span class="cal-num">20</span></span>
+              <span class="cal-day"><span class="cal-num">21</span></span>
+              <span class="cal-day"><span class="cal-num">22</span></span>
+              <span class="cal-day"><span class="cal-num">23</span></span>
+              <span class="cal-day"><span class="cal-num">24</span></span>
+              <span class="cal-day"><span class="cal-num">25</span></span>
+              <span class="cal-day"><span class="cal-num">26</span></span>
+              <span class="cal-day"><span class="cal-num">27</span></span>
+              <span class="cal-day"><span class="cal-num">28</span></span>
+              <span class="cal-day"><span class="cal-num">29</span></span>
+              <span class="cal-day"><span class="cal-num">30</span></span>
+              <span class="cal-day"><span class="cal-num">31</span></span>
+            </div>
+          </div>
+
+          <div class="schedule-month" data-month="jan">
+            <div class="month-title"><h2 style="font-size: 1.4rem; margin: 0;">Январь 2027</h2></div>
+            <div class="calendar-grid" role="grid" aria-label="Календарь января 2027">
+              <span class="cal-dow">Пн</span><span class="cal-dow">Вт</span><span class="cal-dow">Ср</span><span class="cal-dow">Чт</span><span class="cal-dow">Пт</span><span class="cal-dow">Сб</span><span class="cal-dow">Вс</span>
+              <span class="cal-day cal-day--empty" aria-hidden="true"></span>
+              <span class="cal-day cal-day--empty" aria-hidden="true"></span>
+              <span class="cal-day cal-day--empty" aria-hidden="true"></span>
+              <span class="cal-day cal-day--empty" aria-hidden="true"></span>
+              <span class="cal-day"><span class="cal-num">1</span></span>
+              <span class="cal-day"><span class="cal-num">2</span></span>
+              <span class="cal-day"><span class="cal-num">3</span></span>
+              <span class="cal-day"><span class="cal-num">4</span></span>
+              <span class="cal-day"><span class="cal-num">5</span></span>
+              <span class="cal-day"><span class="cal-num">6</span></span>
+              <span class="cal-day"><span class="cal-num">7</span></span>
+              <span class="cal-day"><span class="cal-num">8</span></span>
+              <span class="cal-day"><span class="cal-num">9</span></span>
+              <span class="cal-day"><span class="cal-num">10</span></span>
+              <span class="cal-day"><span class="cal-num">11</span></span>
+              <button class="cal-day cal-day--event" type="button" data-modal-open="lead-modal" data-modal-context="Бронирование: «Обеспечение ЗГТ (базовый курс)», 12 января — 15 февраля 2027"><span class="cal-num">12</span><span class="cal-event">Обеспечение ЗГТ (базовый) · 201 ч</span></button>
+              <span class="cal-day"><span class="cal-num">13</span></span>
+              <span class="cal-day"><span class="cal-num">14</span></span>
+              <span class="cal-day"><span class="cal-num">15</span></span>
+              <span class="cal-day"><span class="cal-num">16</span></span>
+              <span class="cal-day"><span class="cal-num">17</span></span>
+              <span class="cal-day"><span class="cal-num">18</span></span>
+              <span class="cal-day"><span class="cal-num">19</span></span>
+              <button class="cal-day cal-day--event" type="button" data-modal-open="lead-modal" data-modal-context="Уточнение даты: «Модуль: Техническая защита информации»"><span class="cal-num">20</span><span class="cal-event">Модуль: ТЗИ · 24 ч · по запросу</span></button>
+              <span class="cal-day"><span class="cal-num">21</span></span>
+              <span class="cal-day"><span class="cal-num">22</span></span>
+              <span class="cal-day"><span class="cal-num">23</span></span>
+              <span class="cal-day"><span class="cal-num">24</span></span>
+              <span class="cal-day"><span class="cal-num">25</span></span>
+              <button class="cal-day cal-day--event" type="button" data-modal-open="lead-modal" data-modal-context="Лист ожидания: «Обеспечение ЗГТ (повышение квалификации)», 26 января 2027"><span class="cal-num">26</span><span class="cal-event">Обеспечение ЗГТ (ПК) · 56 ч · лист ожидания</span></button>
+              <span class="cal-day"><span class="cal-num">27</span></span>
+              <span class="cal-day"><span class="cal-num">28</span></span>
+              <span class="cal-day"><span class="cal-num">29</span></span>
+              <span class="cal-day"><span class="cal-num">30</span></span>
+              <span class="cal-day"><span class="cal-num">31</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАК ЧИТАТЬ РАСПИСАНИЕ -->
+    <section class="section section--alt" aria-labelledby="legend-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="legend-title">Как читать расписание</h2>
+        </div>
+        <div class="legend">
+          <div class="legend__item">
+            <span class="pill pill--ok">Набор открыт</span>
+            <p><strong>Синяя кнопка</strong>Идёт приём заявок, мест достаточно.</p>
+          </div>
+          <div class="legend__item">
+            <span class="pill pill--few">Мало мест</span>
+            <p><strong>Оранжевая метка</strong>Осталось 1–2 места, успейте забронировать.</p>
+          </div>
+          <div class="legend__item">
+            <span class="pill pill--wait">Лист ожидания</span>
+            <p><strong>Серая кнопка</strong>Группа сформирована. Оставьте заявку — свяжемся, если кто-то откажется или откроется новый поток.</p>
+          </div>
+          <div class="legend__item">
+            <span class="pill pill--request">По запросу</span>
+            <p><strong>Контурная кнопка</strong>Дата и формат согласуются индивидуально под вашу группу.</p>
+          </div>
+        </div>
+        <div class="info-note">
+          Занятия проходят очно в аттестованном учебном классе. Академический час — 45 минут. Режим занятий и перерыв на обед — согласно утверждённому расписанию потока.
+        </div>
+      </div>
+    </section>
+
+    <!-- НЕ ПОДХОДИТ ДАТА ИЛИ ФОРМАТ -->
+    <section class="section" aria-labelledby="custom-title">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2 id="custom-title">Не подходит дата или формат?</h2>
+            <p>Если вам нужно обучить группу сотрудников в другие сроки или на вашей территории, мы согласуем индивидуальные условия.</p>
+          </div>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <button class="btn btn--white" type="button" data-modal-open="lead-modal" data-modal-context="Запрос индивидуального учебного плана (расписание)">Запросить индивидуальный учебный план <span class="arrow" aria-hidden="true">→</span></button>
+            <a class="btn btn--outline" style="box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.55); color: #fff;" href="vyezdnoe.html">Обучение на территории заказчика <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="../assets/img/logo.png" alt="Логотип ООО «СТБ»" width="44" height="43">
+          <p>Учебный центр ООО «Современные технологии безопасности» — дополнительное профессиональное образование в области защиты государственной тайны</p>
+        </div>
+        <nav aria-label="Программы в подвале">
+          <h4>Программы</h4>
+          <ul>
+            <li><a href="programs.html">Все программы</a></li>
+            <li><a href="raspisanie.html">Расписание</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Услуги в подвале">
+          <h4>Услуги</h4>
+          <ul>
+            <li><a class="is-disabled" href="#" data-section="Индивидуальный учебный план">Индивидуальный план</a></li>
+            <li><a href="vyezdnoe.html">Выездное обучение</a></li>
+            <li><a class="is-disabled" href="#" data-section="Корпоративное обучение">Корпоративное</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h4>Контакты</h4>
+          <ul class="footer__contacts">
+            <li><span class="ico" aria-hidden="true">✆</span><a href="tel:88002225472">8 800 222-54-72</a></li>
+            <li><span class="ico" aria-hidden="true">✉</span><a href="mailto:uc@stb-msk.ru">uc@stb-msk.ru</a></li>
+            <li><span class="ico" aria-hidden="true">⚲</span><span>127434, Москва, ул. Прянишникова, д. 19, стр. 1</span></li>
+            <li><span class="ico" aria-hidden="true">◷</span><span>Пн–Пт, 10:00–18:00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__mandatory">
+        <span>Обязательная информация:</span>
+        <a href="svedeniya.html">Сведения об образовательной организации</a> ·
+        <a href="../licenses.html">Лицензии</a> ·
+        <a href="svedeniya.html#sec-3">Документы</a>
+      </div>
+      <div class="footer__legal">
+        <span>© <span data-year>2026</span> ООО «Современные технологии безопасности»</span>
+        <a class="is-disabled" href="#" data-section="Пользовательское соглашение">Пользовательское соглашение</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО: ОСТАВИТЬ ЗАЯВКУ -->
+  <div class="modal" id="lead-modal" role="dialog" aria-modal="true" aria-labelledby="lead-modal-title" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">✕</button>
+      <h2 id="lead-modal-title" style="font-size: 1.4rem;">Оставить заявку</h2>
+      <p class="muted small">Специалист свяжется с вами в течение часа в рабочее время (Пн–Пт, 10:00–18:00).</p>
+      <div class="modal__context" aria-live="polite"></div>
+      <form class="form" novalidate>
+        <input type="hidden" name="topic" value="">
+        <div class="field">
+          <label for="lead-name">Ваше имя <span class="req" aria-hidden="true">*</span></label>
+          <input class="input" id="lead-name" name="name" type="text" autocomplete="name" required>
+          <span class="error">Укажите имя</span>
+        </div>
+        <div class="field">
+          <label for="lead-phone">Телефон <span class="req" aria-hidden="true">*</span></label>
+          <input class="input" id="lead-phone" name="phone" type="tel" autocomplete="tel" data-validate="phone" placeholder="+7 (___) ___-__-__" required>
+          <span class="error">Укажите корректный телефон</span>
+        </div>
+        <div class="field">
+          <label for="lead-email">Электронная почта <span class="req" aria-hidden="true">*</span></label>
+          <input class="input" id="lead-email" name="email" type="email" autocomplete="email" required>
+          <span class="error">Укажите корректный e-mail</span>
+        </div>
+        <div class="field">
+          <label for="lead-org">Организация</label>
+          <input class="input" id="lead-org" name="org" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="lead-comment">Комментарий</label>
+          <textarea class="textarea" id="lead-comment" name="comment" placeholder="Опишите задачу: программа, количество слушателей, сроки"></textarea>
+        </div>
+        <div class="field">
+          <label class="checkbox">
+            <input type="checkbox" name="pdn" required>
+            <span>Согласен на обработку персональных данных <span class="req" aria-hidden="true">*</span></span>
+          </label>
+          <span class="error">Необходимо согласие на обработку персональных данных</span>
+        </div>
+        <button class="btn btn--primary btn--lg btn--block" type="submit">Отправить заявку</button>
+        <p class="form__note">Нажимая кнопку, вы отправляете заявку в ООО «СТБ». Это прототип: данные никуда не передаются.</p>
+      </form>
+      <div class="form__success" role="status">
+        <div class="ok-icon" aria-hidden="true">✓</div>
+        <h3>Заявка отправлена</h3>
+        <p class="muted">Специалист учебного центра свяжется с вами в течение часа в рабочее время.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Выездное обучение на территории заказчика — Учебный центр СТБ</title>
+  <meta name="description" content="Обучение по защите государственной тайны на территории заказчика: те же программы и документы установленного образца, гибкий график, без отрыва сотрудников от работы. Требования к помещению, расчёт стоимости.">
+  <link rel="icon" type="image/png" href="../assets/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__back" href="../index.html" title="На главную stb-msk.ru">← stb-msk.ru</a>
+      <a class="logo" href="index.html" aria-label="Учебный центр СТБ — на главную раздела">
+        <img src="../assets/img/logo.png" alt="Логотип ООО «СТБ»" width="40" height="39">
+        <span class="logo__text">
+          <span class="logo__name">СТБ</span>
+          <span class="logo__sub">Учебный центр</span>
+        </span>
+      </a>
+      <nav class="nav" id="main-nav" aria-label="Навигация учебного центра">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="programs.html">Программы</a></li>
+          <li><a class="nav__link" href="raspisanie.html">Расписание</a></li>
+          <li><a class="nav__link is-disabled" href="#" data-section="Индивидуальный учебный план">Индивидуальный план</a></li>
+          <li><a class="nav__link" href="vyezdnoe.html" aria-current="page">Выездное обучение</a></li>
+          <li class="nav__item">
+            <a class="nav__link" href="svedeniya.html" aria-haspopup="true">Сведения об организации ▾</a>
+            <ul class="dropdown" aria-label="Подразделы сведений об организации">
+              <li class="dropdown__note" aria-hidden="true">Обязательный раздел</li>
+              <li><a href="svedeniya.html#sec-1">Основные сведения</a></li>
+              <li><a href="svedeniya.html#sec-2">Структура и органы управления</a></li>
+              <li><a href="svedeniya.html#sec-3">Документы</a></li>
+              <li><a href="svedeniya.html#sec-4">Образование</a></li>
+              <li><a href="svedeniya.html#sec-5">Руководство и педагогический состав</a></li>
+              <li><a href="svedeniya.html#sec-6">Материально-техническое обеспечение</a></li>
+              <li><a href="svedeniya.html#sec-7">Платные образовательные услуги</a></li>
+              <li><a href="svedeniya.html#sec-8">Финансово-хозяйственная деятельность</a></li>
+              <li><a href="svedeniya.html#sec-9">Вакантные места</a></li>
+              <li><a href="svedeniya.html#sec-10">Стипендии</a></li>
+              <li><a href="svedeniya.html#sec-11">Международное сотрудничество</a></li>
+            </ul>
+          </li>
+          <li><a class="nav__link is-disabled" href="#" data-section="Контакты учебного центра">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <div class="search">
+          <button class="search__toggle" type="button" aria-expanded="false" aria-label="Поиск по сайту">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </button>
+          <form class="search__box" role="search">
+            <input class="search__input" type="search" placeholder="Поиск по сайту…" aria-label="Поиск по сайту">
+            <button class="btn btn--primary" type="submit">Найти</button>
+          </form>
+        </div>
+        <button class="btn btn--primary" type="button" data-modal-open="lead-modal" data-modal-context="Заявка со страницы выездного обучения">Оставить заявку</button>
+      </div>
+      <button class="burger" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="../index.html">Главная</a></li>
+          <li><a href="index.html">Учебный центр</a></li>
+          <li><span aria-current="page">Выездное обучение</span></li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- ПЕРВЫЙ ЭКРАН (HERO) -->
+    <section class="hero" style="padding-bottom: 56px;">
+      <div class="container hero__grid">
+        <div>
+          <span class="eyebrow"><span class="dot dot--blue" aria-hidden="true"></span> Обучение на территории заказчика</span>
+          <h1>Обучаем группу ваших сотрудников без отрыва от работы и командировок</h1>
+          <p class="lead">Те же программы, тот же документ установленного образца, но в комфортном для вас формате и по согласованному графику.</p>
+          <a class="btn btn--primary btn--lg" href="#vyezdnoe-form">Запросить расчёт стоимости <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero__media" data-reveal>
+          <img src="../assets/img/photo-classroom-1.jpg" alt="Преподаватель учебного центра СТБ проводит занятие для группы слушателей" width="880" height="640" style="aspect-ratio: 880/640; object-fit: cover;">
+        </div>
+      </div>
+    </section>
+
+    <!-- КОГДА ВЫЕЗДНОЕ ОБУЧЕНИЕ — ЛУЧШИЙ ВЫБОР -->
+    <section class="section section--alt" aria-labelledby="when-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Сценарии</span>
+          <h2 id="when-title">Когда выездное обучение — лучший выбор</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card" data-reveal>
+            <h3>✓ У вас группа от 3-х сотрудников</h3>
+            <p>Экономия на командировочных, билетах и проживании превышает стоимость организации выезда преподавателя.</p>
+          </article>
+          <article class="card" data-reveal>
+            <h3>✓ Сотрудники не могут надолго покинуть рабочее место</h3>
+            <p>Занятия можно разбить на удобные блоки и встроить в рабочий график организации.</p>
+          </article>
+          <article class="card" data-reveal>
+            <h3>✓ Вы цените конфиденциальность и командный дух</h3>
+            <p>Обучение проходит в кругу коллег одной организации.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ГЛАВНОЕ УСЛОВИЕ -->
+    <section class="section" aria-labelledby="room-title">
+      <div class="container">
+        <div class="grid-2" style="align-items: center;">
+          <div>
+            <span class="eyebrow">Главное условие</span>
+            <h2 id="room-title">Требования к помещению</h2>
+            <p>Обучение по программам защиты государственной тайны проводится исключительно в помещениях, соответствующих требованиям ФСБ России.</p>
+            <p>Для организации выезда у заказчика должен быть действующий <strong>Акт обследования помещения</strong>, подтверждающий его пригодность для работы со сведениями, составляющими государственную тайну.</p>
+            <div class="info-note">Техническое оснащение (ноутбук, проектор/панель) предоставляется заказчиком согласно требованиям программы.</div>
+          </div>
+          <div data-reveal>
+            <img src="../assets/img/photo-classroom-2.jpg" alt="Аттестованное помещение для занятий по защите государственной тайны" width="640" height="440" style="border-radius: 10px; border: 1px solid var(--line); aspect-ratio: 640/440; object-fit: cover;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЧТО МЫ ДЕЛАЕМ ПРИ ВЫЕЗДЕ -->
+    <section class="section section--alt" aria-labelledby="scope-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Зона ответственности</span>
+          <h2 id="scope-title">Что мы делаем при выезде</h2>
+          <p>Мы берём на себя всю методическую и организационную часть:</p>
+        </div>
+        <ul class="check-list" style="max-width: 56em;">
+          <li><span class="tick" aria-hidden="true">✓</span>Проведение обучения строго по утверждённой программе, согласованной с ФСБ России и ФСТЭК России</li>
+          <li><span class="tick" aria-hidden="true">✓</span>Доставка и передача необходимых учебных материалов</li>
+          <li><span class="tick" aria-hidden="true">✓</span>Фирменный «Комплект слушателя СТБ» для каждого участника</li>
+          <li><span class="tick" aria-hidden="true">✓</span>Аттестация и оформление документов установленного образца</li>
+          <li><span class="tick" aria-hidden="true">✓</span>Внесение сведений в ФИС ФРДО</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- СТОИМОСТЬ И ФОРМАТ РАСЧЁТА -->
+    <section class="section" aria-labelledby="price-title">
+      <div class="container">
+        <div class="grid-2" style="align-items: center;">
+          <div>
+            <span class="eyebrow">Прозрачный расчёт</span>
+            <h2 id="price-title">Стоимость и формат расчёта</h2>
+            <p>Стоимость выездного обучения рассчитывается индивидуально и зависит от:</p>
+            <ul>
+              <li>выбранной программы и её объёма;</li>
+              <li>количества слушателей;</li>
+              <li>географии выезда (Москва, МО или другой регион);</li>
+              <li>длительности и интенсивности занятий.</li>
+            </ul>
+            <p>В расчёт включаются: стоимость обучения, транспортные расходы, проживание преподавателя (при необходимости) и суточные.</p>
+          </div>
+          <div class="card" style="text-align: center; padding: 44px;" data-reveal>
+            <h3>Рассчитаем под вашу группу</h3>
+            <p style="margin-bottom: 22px;">Ответим с предварительным расчётом в течение рабочего дня.</p>
+            <a class="btn btn--primary btn--lg" href="#vyezdnoe-form">Рассчитать стоимость для моей группы <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАК МЫ РАБОТАЕМ -->
+    <section class="section section--alt" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Процесс</span>
+          <h2 id="process-title">Как мы работаем</h2>
+        </div>
+        <div class="steps steps--5">
+          <div class="step" data-reveal>
+            <h3>Заявка и подтверждение условий</h3>
+            <p>Вы оставляете заявку, мы проверяем возможность проведения занятий на вашей территории (наличие действующего Акта обследования)</p>
+          </div>
+          <div class="step" data-reveal>
+            <h3>Согласование программы и графика</h3>
+            <p>Утверждаем программу, даты и время проведения занятий</p>
+          </div>
+          <div class="step" data-reveal>
+            <h3>Договор и подготовка</h3>
+            <p>Подписываем договор, вы готовите помещение и список слушателей</p>
+          </div>
+          <div class="step" data-reveal>
+            <h3>Проведение обучения</h3>
+            <p>Преподаватель приезжает в согласованные дни, проводит занятия и итоговую аттестацию</p>
+          </div>
+          <div class="step" data-reveal>
+            <h3>Выдача документов</h3>
+            <p>Вручаем удостоверения, передаём закрывающие документы</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРЕМИУМ-ПАКЕТ -->
+    <section class="section--tight" aria-labelledby="premium-title">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <span class="eyebrow" style="color:#7fb0f2;">Премиум-пакет</span>
+            <h2 id="premium-title">Выезд + индивидуальный план</h2>
+            <p>Максимальный комфорт и эффективность. Проводим обучение по утверждённой программе в удобном для вас темпе и графике, не отрывая сотрудников от работы. Базовое содержание, согласованное с ФСБ и ФСТЭК, остаётся неизменным.</p>
+          </div>
+          <button class="btn btn--white btn--lg" type="button" data-modal-open="lead-modal" data-modal-context="Премиум-пакет: выездное обучение + индивидуальный план">Узнать подробнее об индивидуальном учебном плане <span class="arrow" aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ФОРМА ЗАПРОСА -->
+    <section class="section" id="vyezdnoe-form" aria-labelledby="form-title">
+      <div class="container">
+        <div class="grid-2" style="align-items: start;">
+          <div>
+            <span class="eyebrow">Заявка</span>
+            <h2 id="form-title">Форма запроса на выездное обучение</h2>
+            <p class="lead">Специалист свяжется с вами в рабочее время для уточнения деталей и подготовки предварительного расчёта.</p>
+            <ul class="check-list" style="margin-top: 20px;">
+              <li><span class="tick" aria-hidden="true">✓</span>Ответ в течение часа в рабочее время</li>
+              <li><span class="tick" aria-hidden="true">✓</span>Предварительный расчёт — в течение рабочего дня</li>
+              <li><span class="tick" aria-hidden="true">✓</span>Консультация по требованиям к помещению — бесплатно</li>
+            </ul>
+          </div>
+          <div class="card" data-reveal>
+            <form class="form" novalidate>
+              <div class="field">
+                <label for="vy-inn">ИНН организации <span class="req" aria-hidden="true">*</span></label>
+                <div class="input-with-btn">
+                  <input class="input" id="vy-inn" name="inn" type="text" inputmode="numeric" data-validate="inn" placeholder="10 или 12 цифр" required>
+                  <button class="btn btn--outline" type="button" data-inn-lookup>Найти</button>
+                </div>
+                <span class="error">ИНН состоит из 10 или 12 цифр</span>
+              </div>
+              <div class="field">
+                <label for="vy-org">Название организации <span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="vy-org" name="org" type="text" autocomplete="organization" required>
+                <span class="error">Укажите название организации</span>
+              </div>
+              <div class="form form--2col" style="gap: 16px;">
+                <div class="field">
+                  <label for="vy-name">Контактное лицо <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="vy-name" name="name" type="text" autocomplete="name" required>
+                  <span class="error">Укажите контактное лицо</span>
+                </div>
+                <div class="field">
+                  <label for="vy-phone">Телефон <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="vy-phone" name="phone" type="tel" autocomplete="tel" data-validate="phone" required>
+                  <span class="error">Укажите корректный телефон</span>
+                </div>
+              </div>
+              <div class="form form--2col" style="gap: 16px;">
+                <div class="field">
+                  <label for="vy-email">Email <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="vy-email" name="email" type="email" autocomplete="email" required>
+                  <span class="error">Укажите корректный e-mail</span>
+                </div>
+                <div class="field">
+                  <label for="vy-city">Город проведения <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="vy-city" name="city" type="text" required>
+                  <span class="error">Укажите город</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="vy-program">Интересующая программа</label>
+                <select class="select" id="vy-program" name="program">
+                  <option value="">Выбрать из списка</option>
+                  <option>Организация проведения работ по ЗГТ (72 ч)</option>
+                  <option>Обеспечение ЗГТ — базовый курс (201 ч)</option>
+                  <option>Защита государственной тайны (24 ч)</option>
+                  <option>Обеспечение ЗГТ — повышение квалификации (56 ч)</option>
+                  <option>Несколько программ / нужен подбор</option>
+                </select>
+              </div>
+              <div class="form form--2col" style="gap: 16px;">
+                <div class="field">
+                  <label for="vy-count">Планируемое количество слушателей <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="vy-count" name="count" type="number" min="1" max="100" required>
+                  <span class="error">Укажите количество</span>
+                </div>
+                <div class="field">
+                  <label for="vy-terms">Желаемые сроки</label>
+                  <input class="input" id="vy-terms" name="terms" type="text" placeholder="Например: март 2027">
+                </div>
+              </div>
+              <fieldset class="field" style="border: 0; padding: 0; margin: 0;">
+                <legend style="font-size: .85rem; font-weight: 600; margin-bottom: 8px;">Есть ли у вас аттестованное помещение для работы с гостайной?</legend>
+                <div class="radio-group">
+                  <label class="radio"><input type="radio" name="room" value="yes" checked> Да, есть действующий Акт обследования</label>
+                  <label class="radio"><input type="radio" name="room" value="prepare"> Нет, но можем подготовить</label>
+                  <label class="radio"><input type="radio" name="room" value="consult"> Требуется консультация по требованиям</label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="vy-comment">Комментарий</label>
+                <textarea class="textarea" id="vy-comment" name="comment"></textarea>
+              </div>
+              <div class="field">
+                <label class="checkbox">
+                  <input type="checkbox" name="pdn" required>
+                  <span>Согласие на обработку персональных данных <span class="req" aria-hidden="true">*</span></span>
+                </label>
+                <span class="error">Необходимо согласие на обработку персональных данных</span>
+              </div>
+              <button class="btn btn--primary btn--lg btn--block" type="submit">Отправить заявку</button>
+            </form>
+            <div class="form__success" role="status">
+              <div class="ok-icon" aria-hidden="true">✓</div>
+              <h3>Заявка отправлена</h3>
+              <p class="muted">Специалист свяжется с вами в рабочее время для уточнения деталей и подготовки предварительного расчёта.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЧАСТЫЕ ВОПРОСЫ -->
+    <section class="section section--alt" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Отвечаем заранее</span>
+          <h2 id="faq-title">Частые вопросы по выездному обучению</h2>
+        </div>
+        <div class="accordion">
+          <div class="accordion__item">
+            <h3 style="margin:0;"><button class="accordion__btn" type="button" aria-expanded="false" aria-controls="vf-1" id="vf-1-btn">Какое минимальное количество слушателей для выезда?</button></h3>
+            <div class="accordion__panel" id="vf-1" role="region" aria-labelledby="vf-1-btn">
+              <div class="accordion__panel-inner">Обычно выезд экономически оправдан при группе от 3–4 человек. Для одного слушателя выгоднее присоединиться к открытой группе в нашем учебном классе.</div>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 style="margin:0;"><button class="accordion__btn" type="button" aria-expanded="false" aria-controls="vf-2" id="vf-2-btn">Кто оплачивает проезд и проживание преподавателя?</button></h3>
+            <div class="accordion__panel" id="vf-2" role="region" aria-labelledby="vf-2-btn">
+              <div class="accordion__panel-inner">Транспортные расходы и проживание (если обучение проходит не в Москве или МО) включаются в итоговый счёт и оплачиваются заказчиком по фактическим затратам или по согласованной смете.</div>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 style="margin:0;"><button class="accordion__btn" type="button" aria-expanded="false" aria-controls="vf-3" id="vf-3-btn">Можно ли изменить содержание программы при выездном обучении?</button></h3>
+            <div class="accordion__panel" id="vf-3" role="region" aria-labelledby="vf-3-btn">
+              <div class="accordion__panel-inner">Нет. Обучение проводится строго по программам, согласованным с ФСБ России и ФСТЭК России. Мы привозим к вам утверждённую базу, а не меняем её под заказчика.</div>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <h3 style="margin:0;"><button class="accordion__btn" type="button" aria-expanded="false" aria-controls="vf-4" id="vf-4-btn">Нужно ли нам предоставлять технику?</button></h3>
+            <div class="accordion__panel" id="vf-4" role="region" aria-labelledby="vf-4-btn">
+              <div class="accordion__panel-inner">Да, заказчик предоставляет помещение, столы, стулья и базовую технику (ноутбук преподавателя или ПК, проектор/ТВ-панель). Специальные аттестованные АРМ требуются только для отдельных практических модулей.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="../assets/img/logo.png" alt="Логотип ООО «СТБ»" width="44" height="43">
+          <p>Учебный центр ООО «Современные технологии безопасности» — дополнительное профессиональное образование в области защиты государственной тайны</p>
+        </div>
+        <nav aria-label="Программы в подвале">
+          <h4>Программы</h4>
+          <ul>
+            <li><a href="programs.html">Все программы</a></li>
+            <li><a href="raspisanie.html">Расписание</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Услуги в подвале">
+          <h4>Услуги</h4>
+          <ul>
+            <li><a class="is-disabled" href="#" data-section="Индивидуальный учебный план">Индивидуальный план</a></li>
+            <li><a href="vyezdnoe.html">Выездное обучение</a></li>
+            <li><a class="is-disabled" href="#" data-section="Корпоративное обучение">Корпоративное</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h4>Контакты</h4>
+          <ul class="footer__contacts">
+            <li><span class="ico" aria-hidden="true">✆</span><a href="tel:88002225472">8 800 222-54-72</a></li>
+            <li><span class="ico" aria-hidden="true">✉</span><a href="mailto:uc@stb-msk.ru">uc@stb-msk.ru</a></li>
+            <li><span class="ico" aria-hidden="true">⚲</span><span>127434, Москва, ул. Прянишникова, д. 19, стр. 1</span></li>
+            <li><span class="ico" aria-hidden="true">◷</span><span>Пн–Пт, 10:00–18:00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__mandatory">
+        <span>Обязательная информация:</span>
+        <a href="svedeniya.html">Сведения об образовательной организации</a> ·
+        <a href="../licenses.html">Лицензии</a> ·
+        <a href="svedeniya.html#sec-3">Документы</a>
+      </div>
+      <div class="footer__legal">
+        <span>© <span data-year>2026</span> ООО «Современные технологии безопасности»</span>
+        <a class="is-disabled" href="#" data-section="Пользовательское соглашение">Пользовательское соглашение</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО: ОСТАВИТЬ ЗАЯВКУ -->
+  <div class="modal" id="lead-modal" role="dialog" aria-modal="true" aria-labelledby="lead-modal-title" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">✕</button>
+      <h2 id="lead-modal-title" style="font-size: 1.4rem;">Оставить заявку</h2>
+      <p class="muted small">Специалист свяжется с вами в течение часа в рабочее время (Пн–Пт, 10:00–18:00).</p>
+      <div class="modal__context" aria-live="polite"></div>
+      <form class="form" novalidate>
+        <input type="hidden" name="topic" value="">
+        <div class="field">
+          <label for="lead-name">Ваше имя <span class="req" aria-hidden="true">*</span></label>
+          <input class="input" id="lead-name" name="name" type="text" autocomplete="name" required>
+          <span class="error">Укажите имя</span>
+        </div>
+        <div class="field">
+          <label for="lead-phone">Телефон <span class="req" aria-hidden="true">*</span></label>
+          <input class="input" id="lead-phone" name="phone" type="tel" autocomplete="tel" data-validate="phone" placeholder="+7 (___) ___-__-__" required>
+          <span class="error">Укажите корректный телефон</span>
+        </div>
+        <div class="field">
+          <label for="lead-email">Электронная почта <span class="req" aria-hidden="true">*</span></label>
+          <input class="input" id="lead-email" name="email" type="email" autocomplete="email" required>
+          <span class="error">Укажите корректный e-mail</span>
+        </div>
+        <div class="field">
+          <label for="lead-org">Организация</label>
+          <input class="input" id="lead-org" name="org" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="lead-comment">Комментарий</label>
+          <textarea class="textarea" id="lead-comment" name="comment" placeholder="Опишите задачу: программа, количество слушателей, сроки"></textarea>
+        </div>
+        <div class="field">
+          <label class="checkbox">
+            <input type="checkbox" name="pdn" required>
+            <span>Согласен на обработку персональных данных <span class="req" aria-hidden="true">*</span></span>
+          </label>
+          <span class="error">Необходимо согласие на обработку персональных данных</span>
+        </div>
+        <button class="btn btn--primary btn--lg btn--block" type="submit">Отправить заявку</button>
+        <p class="form__note">Нажимая кнопку, вы отправляете заявку в ООО «СТБ». Это прототип: данные никуда не передаются.</p>
+      </form>
+      <div class="form__success" role="status">
+        <div class="ok-icon" aria-hidden="true">✓</div>
+        <h3>Заявка отправлена</h3>
+        <p class="muted">Специалист учебного центра свяжется с вами в течение часа в рабочее время.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script>
+    // Кнопка «Найти» по ИНН — прототипная заглушка автозаполнения
+    document.querySelectorAll("[data-inn-lookup]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        window.stbToast("Автозаполнение по ИНН появится в финальной версии (интеграция с реестром ФНС)");
+      });
+    });
+  </script>
+</body>
+</html>
